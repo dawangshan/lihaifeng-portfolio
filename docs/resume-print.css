@@ -95,6 +95,8 @@ h1 {
   font-size: 11pt;
   font-weight: 650;
 }
+.print-tags { margin-block-start: 1.2mm; color: var(--accent); font-size: 9.4pt; font-weight: 600; }
+.print-basics { margin-block-start: .8mm; color: var(--muted); font-size: 9pt; }
 
 address, .entry-link {
   color: var(--accent);
@@ -130,6 +132,19 @@ h3 {
 }
 
 .entry + .entry { margin-block-start: 2.6mm; }
+
+/* 项目三级分层：AI 重点单独展示 / 策划计划书 / 平面摄影文案聚合 */
+.entry-featured {
+  border-left: 2.2pt solid var(--accent);
+  padding-left: 3.2mm;
+}
+.entry-featured h3 { color: var(--accent); font-size: 11.4pt; }
+.entry-featured + .entry-featured { margin-block-start: 2.2mm; }
+.entry-compact + .entry-compact { margin-block-start: 2mm; }
+.entry-aggregated + .entry-aggregated { margin-block-start: 1.7mm; }
+.entry-aggregated ul { font-size: 9.4pt; }
+.entry-aggregated li { line-height: 1.4; }
+.entry-aggregated li + li { margin-block-start: .2mm; }
 
 .entry-head {
   display: flex;

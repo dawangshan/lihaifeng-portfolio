@@ -50,6 +50,19 @@
       <div class="profile-scroll" role="region" tabindex="0"></div>
     </div>
   </main>
+  <div class="media-stage" id="media-stage" hidden>
+    <div class="media-stage-head">
+      <span class="media-stage-title" id="media-stage-title"></span>
+      <span class="media-stage-count" id="media-count"></span>
+      <button class="media-close" id="media-close" type="button" aria-label="关闭媒体展示">×</button>
+    </div>
+    <div class="media-viewport" id="media-viewport">
+      <div class="media-track" id="media-track"></div>
+      <button class="media-arrow media-prev" id="media-prev" type="button" aria-label="上一张">‹</button>
+      <button class="media-arrow media-next" id="media-next" type="button" aria-label="下一张">›</button>
+    </div>
+    <div class="media-dots" id="media-dots"></div>
+  </div>
   <section class="chat-answer-region" id="chat-answer-region" aria-label="AI 回答" hidden>
     <div class="chat-answer-output" id="chat-answer-output" tabindex="0">
       <div class="chat-answer-draft" id="chat-answer-draft"></div>
@@ -69,7 +82,7 @@
         <input id="chat-input" type="text" placeholder="询问项目或经历" aria-describedby="chat-status" maxlength="1500" enterkeyhint="send" autocomplete="off" required disabled>
         <button class="chat-icon" id="chat-clear" type="button" aria-label="关闭回答" hidden>×</button>
         <button class="chat-icon chat-stop" id="chat-stop" type="button" aria-label="停止回答" hidden>■</button>
-        <button class="chat-icon chat-send" id="chat-send" type="submit" aria-label="发送" disabled>↑</button>
+        <button class="chat-icon chat-send" id="chat-send" type="button" aria-label="发送" disabled>↑</button>
       </div>
     </form>
     <p class="sr-only" id="chat-announcement" role="status"></p>
