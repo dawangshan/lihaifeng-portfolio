@@ -1,6 +1,6 @@
 window.PORTFOLIO_CHAT = {
-  // Same-origin Vercel serverless function. Credentials stay in server-side environment variables.
-  endpoint: "/api/chat",
+  // Set the public gateway URL for /chat/stream. Keep credentials on the server.
+  endpoint: "",
   // Set both of these when visitor verification is enabled on the Agent.
   accessEndpoint: "",
   turnstileSiteKey: ""
